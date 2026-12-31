@@ -57,7 +57,7 @@ End-to-end data warehouse: **~1.8M records from 7 sources**, batch and streaming
 </td>
 <td width="50%" valign="top">
 
-#### 🩸 [Blood Donation Management System](https://github.com/hasnain-2802/alkhidmat_it_bd)
+#### 🩸 [Blood Donation Management](https://github.com/hasnain-2802/alkhidmat_it_bd)
 Full-stack platform connecting donors, hospitals and blood banks: emergency requests, location-based donor matching, eligibility tracking and email alerts.
 
 <img src="https://img.shields.io/badge/Node.js-EDE6DB?style=flat-square&logo=nodedotjs&logoColor=2D3436"/> <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20PostGIS-EDE6DB?style=flat-square&logo=postgresql&logoColor=2D3436"/>
