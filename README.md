@@ -3,25 +3,24 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EDE6DB,100:C5CFC3&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=2D3436&desc=Computer%20Science%20%40%20IBA%20Karachi%20%C2%B7%20Software%20%C2%B7%20Data%20%C2%B7%20Product&descAlignY=70&descSize=17" width="100%"/>
 </picture>
 
-## 💫 About Me
+##  About Me
 
 I'm a Computer Science student at **IBA Karachi** who enjoys building things end to end, from the first requirement to a working product. My degree has taken me across the stack: web applications, APIs and databases, machine learning, and data engineering, along with the software engineering practice of planning, documenting and shipping as a team.
 
-- 🌐 **Full-stack development:** TypeScript and Node.js applications backed by PostgreSQL and MongoDB
-- 📊 **Data and BI:** ETL pipelines, data warehouses and dashboards that turn raw data into decisions
-- 🤖 **Machine learning:** classification models built on real medical signal data
-- 🧭 **Product and delivery:** requirements, documentation and Jira-based teamwork
+-  **Full-stack development:** TypeScript and Node.js applications backed by PostgreSQL and MongoDB
+-  **Data and BI:** ETL pipelines, data warehouses and dashboards that turn raw data into decisions
+-  **Machine learning:** classification models built on real medical signal data
+-  **Product and delivery:** requirements, documentation and Jira-based teamwork
 
-I'm currently looking for internships in **software engineering, data, or product and QA**.
 
-## 🌐 Socials
+##  Socials
 
 <p>
   <a href="mailto:hasnain.abbas2802@gmail.com"><img src="https://img.shields.io/badge/Email-5C6B73?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Karachi,%20Pakistan-7A8B7F?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </p>
 
-## 💻 Tech Stack
+## Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-4A5759?style=for-the-badge&logo=python&logoColor=white"/>
@@ -44,13 +43,13 @@ I'm currently looking for internships in **software engineering, data, or produc
   <img src="https://img.shields.io/badge/Jira-A39382?style=for-the-badge&logo=jira&logoColor=white"/>
 </p>
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 💊 [Pharma Cold-Chain Data Warehouse](https://github.com/hasnain-2802/pharma_sales_dwh)
+####  [Pharma Cold-Chain Data Warehouse](https://github.com/hasnain-2802/pharma_sales_dwh)
 End-to-end data warehouse: **~1.8M records from 7 sources**, batch and streaming ingestion, validation that kept rejects to **0.06%**, and 14 Grafana BI dashboards.
 
 <img src="https://img.shields.io/badge/Airflow-EDE6DB?style=flat-square&logo=apacheairflow&logoColor=2D3436"/> <img src="https://img.shields.io/badge/PostgreSQL-EDE6DB?style=flat-square&logo=postgresql&logoColor=2D3436"/> <img src="https://img.shields.io/badge/Grafana-EDE6DB?style=flat-square&logo=grafana&logoColor=2D3436"/> <img src="https://img.shields.io/badge/Docker-EDE6DB?style=flat-square&logo=docker&logoColor=2D3436"/>
