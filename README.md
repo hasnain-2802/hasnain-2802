@@ -1,11 +1,18 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1E2428,100:2F3B35&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=EDE6DB&desc=Data%20Engineering%20%C2%B7%20BI%20%C2%B7%20Product%20and%20QA&descAlignY=70&descSize=17"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EDE6DB,100:C5CFC3&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=2D3436&desc=Data%20Engineering%20%C2%B7%20BI%20%C2%B7%20Product%20and%20QA&descAlignY=70&descSize=17" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1E2428,100:2F3B35&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=EDE6DB&desc=Computer%20Science%20%40%20IBA%20Karachi%20%C2%B7%20Software%20%C2%B7%20Data%20%C2%B7%20Product&descAlignY=70&descSize=17"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EDE6DB,100:C5CFC3&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=2D3436&desc=Computer%20Science%20%40%20IBA%20Karachi%20%C2%B7%20Software%20%C2%B7%20Data%20%C2%B7%20Product&descAlignY=70&descSize=17" width="100%"/>
 </picture>
 
 ## 💫 About Me
 
-I'm a Computer Science student at **IBA Karachi** who builds data pipelines and warehouses, then turns them into dashboards people actually use. I'm interested in **data engineering, business intelligence, product management and QA**, and I'm open to internships.
+I'm a Computer Science student at **IBA Karachi** who enjoys building things end to end, from the first requirement to a working product. My degree has taken me across the stack: web applications, APIs and databases, machine learning, and data engineering, along with the software engineering practice of planning, documenting and shipping as a team.
+
+- 🌐 **Full-stack development:** TypeScript and Node.js applications backed by PostgreSQL and MongoDB
+- 📊 **Data and BI:** ETL pipelines, data warehouses and dashboards that turn raw data into decisions
+- 🤖 **Machine learning:** classification models built on real medical signal data
+- 🧭 **Product and delivery:** requirements, documentation and Jira-based teamwork
+
+I'm currently looking for internships in **software engineering, data, or product and QA**.
 
 ## 🌐 Socials
 
