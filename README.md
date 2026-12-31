@@ -1,4 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EDE6DB,100:C5CFC3&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=2D3436&desc=Data%20Engineering%20%C2%B7%20BI%20%C2%B7%20Product%20and%20QA&descAlignY=70&descSize=17" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1E2428,100:2F3B35&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=EDE6DB&desc=Data%20Engineering%20%C2%B7%20BI%20%C2%B7%20Product%20and%20QA&descAlignY=70&descSize=17"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EDE6DB,100:C5CFC3&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=2D3436&desc=Data%20Engineering%20%C2%B7%20BI%20%C2%B7%20Product%20and%20QA&descAlignY=70&descSize=17" width="100%"/>
+</picture>
 
 ## 💫 About Me
 
@@ -14,11 +17,11 @@ I'm a Computer Science student at **IBA Karachi** who builds data pipelines and 
 ## 💻 Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-2D3436?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-2D3436?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-2D3436?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-2D3436?style=for-the-badge&logo=javascript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-2D3436?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-4A5759?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4A5759?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-4A5759?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-4A5759?style=for-the-badge&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-4A5759?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <br/>
   <img src="https://img.shields.io/badge/PostgreSQL-5C6B73?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-5C6B73?style=for-the-badge&logo=mongodb&logoColor=white"/>
@@ -78,7 +81,13 @@ Detects cardiac arrhythmias from ECG heartbeat signals: preprocessing, feature e
 ## 📊 GitHub Stats
 
 <p>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=hasnain-2802&hide_border=true&background=161B22&ring=9DB0A3&fire=C2B19C&currStreakLabel=EDE6DB&sideLabels=B8C2BC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8A8F91&stroke=30363D"/>
   <img src="https://streak-stats.demolab.com/?user=hasnain-2802&hide_border=true&background=F7F4EF&ring=7A8B7F&fire=A39382&currStreakLabel=2D3436&sideLabels=5C6B73&currStreakNum=2D3436&sideNums=2D3436&dates=8A8F91&stroke=D9CFC1"/>
+</picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C5CFC3,100:EDE6DB&height=90&section=footer" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2F3B35,100:1E2428&height=90&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C5CFC3,100:EDE6DB&height=90&section=footer" width="100%"/>
+</picture>
