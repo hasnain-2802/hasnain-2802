@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1E2428,100:2F3B35&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=EDE6DB&desc=Computer%20Science%20%40%20IBA%20Karachi%20%C2%B7%20Software%20%C2%B7%20Data%20%C2%B7%20Product&descAlignY=70&descSize=17"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:5C6B73,100:9DB0A3&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=EDE6DB&desc=Computer%20Science%20%40%20IBA%20Karachi%20%C2%B7%20Software%20%C2%B7%20Data%20%C2%B7%20Product&descAlignY=70&descSize=17"/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EDE6DB,100:C5CFC3&height=170&section=header&text=Hasnain%20Abbas&fontSize=46&fontColor=2D3436&desc=Computer%20Science%20%40%20IBA%20Karachi%20%C2%B7%20Software%20%C2%B7%20Data%20%C2%B7%20Product&descAlignY=70&descSize=17" width="100%"/>
 </picture>
 
@@ -95,6 +95,6 @@ Detects cardiac arrhythmias from ECG heartbeat signals: preprocessing, feature e
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2F3B35,100:1E2428&height=90&section=footer"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:9DB0A3,100:5C6B73&height=90&section=footer"/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C5CFC3,100:EDE6DB&height=90&section=footer" width="100%"/>
 </picture>
